@@ -1,0 +1,1 @@
+{"name":"makefun-best-soccer-game","private":true,"scripts":{"start":"node serve.ts","test":"node tests.mjs"},"type":"module"}
