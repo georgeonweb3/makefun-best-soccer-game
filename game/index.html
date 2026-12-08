@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lagos Cage Kings — Street Soccer Showdown</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="960" height="540" aria-label="Lagos Cage Kings street soccer game"></canvas>
+
+  <div id="title-screen">
+    <p class="kicker">STREET CUP FINAL · FLOODLIGHTS · 5-A-SIDE CAGE SOCCER</p>
+    <h1>Lagos Cage Kings</h1>
+    <p class="subtitle">Street Soccer Showdown</p>
+    <p class="blurb">Two minutes. One cage. No throw-ins — the fence keeps every ball alive.<br>
+    Dribble, pass, charge your shot and beat the diving Lions keeper.<br>
+    Level at full time? Golden goal: next goal takes the cup.</p>
+    <div class="diff-row" role="group" aria-label="Difficulty">
+      <button data-diff="street">Street</button>
+      <button data-diff="pro" class="active">Pro</button>
+      <button data-diff="legend">Legend</button>
+    </div>
+    <button id="start">Kick off</button>
+    <p class="controls">
+      <b>Move</b> WASD / arrows · <b>Hold Space</b> charge shot, release to fire (steer with ↑↓) ·
+      <b>X</b> pass · <b>C</b> switch player · <b>Shift</b> sprint · <b>Space/X</b> tackle when defending ·
+      <b>P</b> pause · <b>M</b> mute<br>
+      Touch: on-screen pad + SHOOT / PASS / RUN buttons. You attack the right-hand goal →
+    </p>
+  </div>
+
+  <div id="fulltime-screen" hidden>
+    <h2 id="result-title">FULL TIME</h2>
+    <div id="result-stats"></div>
+    <button id="again">Play again</button>
+    <p class="controls">Enter also restarts. Try Legend for a sharper Lions side.</p>
+  </div>
+
+  <div id="touch" aria-hidden="false">
+    <div class="pad">
+      <button id="t-up" aria-label="Move up">▲</button>
+      <div class="pad-mid">
+        <button id="t-left" aria-label="Move left">◀</button>
+        <button id="t-right" aria-label="Move right">▶</button>
+      </div>
+      <button id="t-down" aria-label="Move down">▼</button>
+    </div>
+    <div class="actions">
+      <button id="t-shoot" class="shoot">SHOOT</button>
+      <button id="t-pass">PASS</button>
+      <button id="t-sprint">RUN</button>
+    </div>
+  </div>
+
+  <button id="mute" aria-label="Toggle sound">Sound: on</button>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
